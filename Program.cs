@@ -1,7 +1,12 @@
 ﻿List<Kendaraan> data_kendaraan = new List<Kendaraan>()
 {
     new Kendaraan("beat",  125000, "X 1234 M"), 
-    new Kendaraan("pcx",  255000, "X 5234 M"), 
+    new Kendaraan("pcx",  255000, "X 5234 M"),
+    new Mobil("xpander",  500000, "X 9234 M"), 
+    new Mobil("civic",  500000, "X 7834 M"), 
+    new Minibus("xpander",  500000, "X 9234 M"), 
+    new Minibus("xpander",  500000, "X 9234 M"), 
+    
 };
 
 class Kendaraan
